@@ -1,0 +1,19 @@
+graph TD
+    %%{init: {'flowchart': {'nodeSpacing': 50, 'rankSpacing': 50}}}%%
+    initialize --> processData
+    initialize --> log
+    initialize --> setupData
+    processData --> log
+    setupData --> log
+    mainFunction --> log
+    mainFunction --> getData
+    mainFunction --> initialize
+    mainFunction --> methodName
+    mainFunction --> processData
+    mainFunction --> firstHelper
+    mainFunction --> secondHelper
+    mainFunction --> thirdHelper
+    firstHelper --> utilityFunction
+    secondHelper --> utilityFunction
+    secondHelper --> anotherUtility
+    anotherUtility --> utilityFunction
